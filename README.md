@@ -1,10 +1,12 @@
 <h2 align="center">Hi 👋! I'm <span style="color:#f39c12;">Shreyas Kamath</span></h2>
-<h4 align="center">Senior Machine Learning & Computer Vision Engineer | PhD | Sunnyvale, CA 🌉</h4>
+<h4 align="center">Senior Machine Learning Engineer | Computer Vision | PhD | Sunnyvale, CA 🌉</h4>
 
 <p align="center">
   <a href="mailto:shreyaskamathkm@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/shreyaskamath/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://scholar.google.com/citations?user=dMTASX8AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" /></a>
+  <a href="https://github.com/shreyaskamathkm"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://shreyaskamathkm.github.io/digital-cv/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=github&logoColor=f0b35d" /></a>
 </p>
 
 ---
@@ -47,15 +49,16 @@
 <h3 align="center">👨‍💻 About Me</h3>
 
 <p align="center">
-  🚀 <b>Senior Computer Vision Engineer</b> at SimpliSafe<br>
+  🚀 <b>Senior Machine Learning Engineer</b> at SimpliSafe<br>
   🎓 <b>PhD in Electrical & Computer Engineering</b> (Tufts University)<br>
   🌉 Based in Sunnyvale, CA<br>
+  🌐 <b>Portfolio:</b> <a href="https://shreyaskamathkm.github.io/digital-cv/">shreyaskamathkm.github.io/digital-cv</a><br>
   <br>
   🧠 <b>Expertise:</b> Machine Learning, Deep Learning, Computer Vision, Generative AI, Multimodal Models, Model Optimization<br>
   🛠️ <b>Core Skills:</b> Object Detection, Model Compression, Image Restoration & Segmentation<br>
-  🐍 <b>Pythonista</b> with 7+ years of hands-on coding<br>
-  📚 <b>20+ publications</b> & <b>5 patents</b> (2 granted, 3 pending)<br>
-  🤝 <b>Industry & Academic Experience:</b> 8+ years across research and product teams<br>
+  🐍 <b>Pythonista</b> with 10 years in computer vision and 5 years shipping production ML<br>
+  📚 <b>22 peer-reviewed papers</b> & <b>5 granted patents</b> (4 pending)<br>
+  🤝 <b>Industry & Academic Experience:</b> 10 years across research and product teams<br>
   🌱 <b>Lifelong learner</b> passionate about building impactful AI solutions
 </p>
 ---
